@@ -130,50 +130,50 @@ function main(config) {
     vod_direct_rule: {
       ...baseProviderClassical,
       format: "yaml",
-      url: "https://ghfast.top/https://raw.githubusercontent.com/GodLike631/Shadow-Rocket/refs/heads/main/hdys_vod_direct.yaml",
+      url: "https://raw.githubusercontent.com/GodLike631/Shadow-Rocket/refs/heads/main/hdys_vod_direct.yaml",
       path: "./rule_set/hdys_vod_direct.yaml"
     },
     vod_proxy_rule: {
       ...baseProviderClassical,
       format: "yaml",
-      url: "https://ghfast.top/https://raw.githubusercontent.com/GodLike631/Shadow-Rocket/refs/heads/main/hdys_vod_proxy.yaml",
+      url: "https://raw.githubusercontent.com/GodLike631/Shadow-Rocket/refs/heads/main/hdys_vod_proxy.yaml",
       path: "./rule_set/hdys_vod_proxy.yaml"
     },
     // 自定义规则‑domain类型（text格式 *.list）
     myDirect: {
       ...baseProviderDomain,
       path: "./rule_set/myDirect.list",
-      url: "https://ghfast.top/https://github.com/158212892/QuantumultXMark/raw/personal/ruleSet/myDirect.list"
+      url: "https://github.com/158212892/QuantumultXMark/raw/personal/ruleSet/myDirect.list"
     },
     myReject: {
       ...baseProviderDomain,
       path: "./rule_set/myReject.list",
-      url: "https://ghfast.top/https://github.com/158212892/QuantumultXMark/raw/personal/ruleSet/myReject.list"
+      url: "https://github.com/158212892/QuantumultXMark/raw/personal/ruleSet/myReject.list"
     },
     myProxy: {
       ...baseProviderDomain,
       path: "./rule_set/myProxy.list",
-      url: "https://ghfast.top/https://github.com/158212892/QuantumultXMark/raw/personal/ruleSet/myProxy.list"
+      url: "https://github.com/158212892/QuantumultXMark/raw/personal/ruleSet/myProxy.list"
     },
     AppleAI: {
       ...baseProviderClassical,
       path: "./rule_set/AppleAI.list",
-      url: "https://ghfast.top/https://raw.githubusercontent.com/ddgksf2013/Filter/refs/heads/master/AppleIntelligence.list"
+      url: "https://raw.githubusercontent.com/ddgksf2013/Filter/refs/heads/master/AppleIntelligence.list"
     },
     PanVod: {
       ...baseProviderClassical,
       path: "./rule_set/PanVod.list",
-      url: "https://ghfast.top/https://raw.githubusercontent.com/eulac-dev/Proxy/refs/heads/main/Shadowrocket/Rules/PanVod.list"
+      url: "https://raw.githubusercontent.com/eulac-dev/Proxy/refs/heads/main/Shadowrocket/Rules/PanVod.list"
     },
     ResourceSite: {
       ...baseProviderClassical,
       path: "./rule_set/ResourceSite.list",
-      url: "https://ghfast.top/https://raw.githubusercontent.com/eulac-dev/Proxy/refs/heads/main/Shadowrocket/Rules/ResourceSite.list"
+      url: "https://raw.githubusercontent.com/eulac-dev/Proxy/refs/heads/main/Shadowrocket/Rules/ResourceSite.list"
     },
     ResourceSite1: {
       ...baseProviderClassical,
       path: "./rule_set/ResourceSite1.list",
-      url: "https://ghfast.top/https://github.com/158212892/QuantumultXMark/raw/refs/heads/personal/ruleSet/ResourceSite1.list"
+      url: "https://github.com/158212892/QuantumultXMark/raw/refs/heads/personal/ruleSet/ResourceSite1.list"
     }
   };
 
