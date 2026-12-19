@@ -1,35 +1,38 @@
-wogg.live
-wogg.net
-yiso.fun
-yiso.eu.org
-943399.xyz
-tttml.com
-macked.app
-m-team.cc
+DOMAIN,shturl.cc
+DOMAIN,wogg.net
+DOMAIN,yiso.fun
+DOMAIN,yiso.eu.org
+DOMAIN-SUFFIX,943399.xyz
+DOMAIN-SUFFIX,shturl.cc
+DOMAIN,macked.app
+DOMAIN,m-team.cc
 # ux.21cn.com
-haimianxz.com
-leijing.xyz
+DOMAIN,shturl.cc/7UO
+DOMAIN,shturl.cc/2
 # IP查看
-ip4.me
-ip6.me
-ip6only.me
-ip.sb
+DOMAIN,ip4.me
+DOMAIN,ip6.me
+DOMAIN,ip6only.me
+DOMAIN,ip.sb
 # iOS签名ipa安装
-app.localhost.qaq.wiki
-backloop.dev
-lcsignx.com
+DOMAIN,app.localhost.qaq.wiki
+DOMAIN,backloop.dev
+DOMAIN-SUFFIX,lcsignx.com
+DOMAIN-SUFFIX,zhosix.com
+DOMAIN,api.palera.in
+DOMAIN,ipadn.localtest.me
 #
-onejailbreak.com
-nbtool8.com
+DOMAIN,onejailbreak.com
+DOMAIN,nbtool8.com
 
 # TMDB 代理
 # API
-api.tmdb.org
+DOMAIN,api.tmdb.org
 # 图片
-images.tmdb.org
+DOMAIN,images.tmdb.org
 #
-tmdb.eplayerx.com
-themby.chrux.de
-api.libraplayer.net
-api.graphql.imdb.com
-sub.lytvs.top
+DOMAIN,tmdb.eplayerx.com
+DOMAIN,themby.chrux.de
+DOMAIN,api.libraplayer.net
+DOMAIN,api.graphql.imdb.com
+DOMAIN,shturl.cc/Ums
