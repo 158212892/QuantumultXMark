@@ -141,7 +141,7 @@ function main(config) {
     },
     // 自定义规则‑domain类型（text格式 *.list）
     myDirect: {
-      ...baseProviderDomain,
+      ...baseProviderClassical,
       path: "./rule_set/myDirect.list",
       url: "https://github.com/158212892/QuantumultXMark/raw/personal/ruleSet/myDirect.list"
     },
