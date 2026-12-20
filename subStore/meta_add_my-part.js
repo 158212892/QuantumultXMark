@@ -110,11 +110,11 @@ function main(config) {
 
   // ========== 3. 自定义规则 ==========
   const customRules = [
-    "RULE-SET,vod_direct_rule,DIRECT",
-    `RULE-SET,vod_proxy_rule,${proxyTarget}`,
-    "RULE-SET,myDirect,DIRECT",
+    "RULE-SET,myDirectDomain,DIRECT",
     "RULE-SET,myReject,REJECT",
     `RULE-SET,myProxy,${proxyTarget}`,
+    "RULE-SET,vod_direct_rule,DIRECT",
+    `RULE-SET,vod_proxy_rule,${proxyTarget}`,
     `RULE-SET,AppleAI,${aiTarget}`,
     "RULE-SET,PanVod,DIRECT",
     "RULE-SET,ResourceSite,DIRECT",
@@ -126,21 +126,8 @@ function main(config) {
   // ========== 4. 规则集 ==========
   config["rule-providers"] = {
     ...(config["rule-providers"] || {}),
-    // 新增：影视vod规则集，源文件为yaml，覆盖 format: "yaml"
-    vod_direct_rule: {
-      ...baseProviderClassical,
-      format: "yaml",
-      url: "https://raw.githubusercontent.com/GodLike631/Shadow-Rocket/refs/heads/main/hdys_vod_direct.yaml",
-      path: "./rule_set/hdys_vod_direct.yaml"
-    },
-    vod_proxy_rule: {
-      ...baseProviderClassical,
-      format: "yaml",
-      url: "https://raw.githubusercontent.com/GodLike631/Shadow-Rocket/refs/heads/main/hdys_vod_proxy.yaml",
-      path: "./rule_set/hdys_vod_proxy.yaml"
-    },
     // 自定义规则‑domain类型（text格式 *.list）
-    myDirect: {
+    myDirectDomain: {
       ...baseProviderDomain,
       path: "./rule_set/myDirectDomain.list",
       url: "https://github.com/158212892/QuantumultXMark/raw/personal/ruleSet/myDirectDomain.list"
@@ -154,6 +141,19 @@ function main(config) {
       ...baseProviderDomain,
       path: "./rule_set/myProxy.list",
       url: "https://github.com/158212892/QuantumultXMark/raw/personal/ruleSet/myProxy.list"
+    },
+    // 新增：影视vod规则集，源文件为yaml，覆盖 format: "yaml"
+    vod_direct_rule: {
+      ...baseProviderClassical,
+      format: "yaml",
+      url: "https://raw.githubusercontent.com/GodLike631/Shadow-Rocket/refs/heads/main/hdys_vod_direct.yaml",
+      path: "./rule_set/hdys_vod_direct.yaml"
+    },
+    vod_proxy_rule: {
+      ...baseProviderClassical,
+      format: "yaml",
+      url: "https://raw.githubusercontent.com/GodLike631/Shadow-Rocket/refs/heads/main/hdys_vod_proxy.yaml",
+      path: "./rule_set/hdys_vod_proxy.yaml"
     },
     AppleAI: {
       ...baseProviderClassical,
